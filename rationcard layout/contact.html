@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+
+        *{
+            font-family: 'inter';
+
+        }
+        body {
+  background: #f5f6f8;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #f8f9fb;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo .dot {
+  width: 10px;
+  height: 10px;
+  background: #000;
+}
+
+.logo .text {
+  font-size: 30px;
+  color: #2b2f7a;
+  font-weight: bold;
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+}
+
+/* Login Button */
+.login-btn {
+  background: #2b2f7a;
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 10px;
+}
+
+/* Hamburger */
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: #f8f9fb;
+    flex-direction: column;
+    width: 200px;
+    padding: 15px;
+    gap: 15px;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  #menu-toggle:checked ~ .menu {
+    display: flex;
+  }
+}
+
+body {
+  background: #eef1f4;
+  color: #0f172a;
+}
+
+/* Section */
+.help-section {
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Headings */
+.container h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 30px;
+  color: #4b6fa5;
+  margin-bottom: 40px;
+}
+
+.container h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+/* FAQ */
+.faq-item {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 15px 20px;
+}
+
+.faq-item summary {
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Arrow */
+.faq-item summary::after {
+  content: "⌄";
+  float: right;
+  font-size: 25px;
+  transition: transform 0.3s;
+}
+
+.faq-item[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.faq-item p {
+  margin-top: 15px;
+  font-size: 25px;
+  line-height: 1.6;
+  color: #1f2937;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .container h1 {
+    font-size: 30px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .container h2 {
+    font-size: 22px;
+  }
+
+  .faq-item summary {
+    font-size: 16px;
+  }
+
+  .faq-item p {
+    font-size: 15px;
+  }
+
+  .help-section {
+    padding: 40px 15px;
+  }
+}
+
+/* Section */
+.contact-info-section {
+  padding: 50px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Title */
+.container h2 {
+  font-size: 40px;
+  margin-bottom: 25px;
+}
+
+/* Card */
+.contact-card {
+  display: grid;
+  grid-template-columns: 60px 1fr auto;
+  align-items: center;
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  gap: 20px;
+}
+
+/* Icon */
+.icon {
+  width: 50px;
+  height: 50px;
+  background: #eef2f7;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: #0f172a;
+}
+
+/* Details */
+.details h3 {
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.details p {
+  font-size: 20px;
+  color: #4b6fa5;
+}
+
+/* Value */
+.value {
+  font-size: 25px;
+  color: #0f172a;
+  text-align: right;
+  max-width: 360px;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .contact-card {
+    grid-template-columns: 50px 1fr;
+    gap: 15px;
+  }
+
+  .value {
+    grid-column: 2 / 3;
+    text-align: left;
+    margin-top: 8px;
+    font-size: 15px;
+  }
+
+  .container h2 {
+    font-size: 26px;
+  }
+}
+
+/* Footer */
+.footer {
+  background: #3b3f8f;
+  color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* Links */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Text */
+.footer-text {
+  font-size: 25px;
+  opacity: 0.9;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-links a {
+    font-size: 16px;
+  }
+
+  .footer-text {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+<body>
+
+     <header class="navbar">
+  <div class="logo">
+    <span class="dot"></span>
+    <span class="text">G-E-Portal</span>
+  </div>
+
+  <!-- Hamburger -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+  <nav class="menu">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizenlogin.html" class="login-btn">Login</a>
+  </nav>
+</header>
+
+    <section class="help-section">
+  <div class="container">
+
+    <h1>Help & Contact</h1>
+    <p class="subtitle">
+      Find answers to common questions or get in touch with our support team.
+    </p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details class="faq-item">
+      <summary>How do I apply for a ration card?</summary>
+      <p>You can apply for a ration card online through the portal by filling
+         out the application form and submitting the required documents.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What documents are required for application?</summary>
+      <p>Proof of identity, proof of residence, and a recent passport-sized
+         photograph are required. Additional documents may vary by region.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How can I track my application status?</summary>
+      <p>You can track your application status using the application reference
+         number provided after submission.</p>
+    </details>
+
+  </div>
+</section>
+
+<section class="contact-info-section">
+  <div class="container">
+
+    <h2>Contact Information</h2>
+
+    <div class="contact-card">
+      <div class="icon">
+        <i class="fa-solid fa-phone"></i>
+      </div>
+      <div class="details">
+        <h3>Helpline Number</h3>
+        <p>Available Monday to Friday, 9 AM to 6 PM</p>
+      </div>
+      <div class="value">+91-123-456-7890</div>
+    </div>
+
+    <div class="contact-card">
+      <div class="icon">
+        <i class="fa-solid fa-envelope"></i>
+      </div>
+      <div class="details">
+        <h3>Email Support</h3>
+        <p>Response within 2 business days</p>
+      </div>
+      <div class="value">support@rationcard.gov.in</div>
+    </div>
+
+    <div class="contact-card">
+      <div class="icon">
+        <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <div class="details">
+        <h3>Office Address</h3>
+        <p>Visit during office hours</p>
+      </div>
+      <div class="value">
+        Ration Card Department, Government Building, New Delhi, India
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!--footer section-->
+
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Accessibility</a>
+  </div>
+
+  <p class="footer-text">
+    © 2024 Ration Card Services. All rights reserved.
+  </p>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+
+        *{
+            font-family: 'inter';
+
+        }
+        body {
+  background: #f5f6f8;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #f8f9fb;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo .dot {
+  width: 10px;
+  height: 10px;
+  background: #000;
+}
+
+.logo .text {
+  font-size: 30px;
+  color: #2b2f7a;
+  font-weight: bold;
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+}
+
+/* Login Button */
+.login-btn {
+  background: #2b2f7a;
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 10px;
+}
+
+/* Hamburger */
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: #f8f9fb;
+    flex-direction: column;
+    width: 200px;
+    padding: 15px;
+    gap: 15px;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  #menu-toggle:checked ~ .menu {
+    display: flex;
+  }
+}
+
+
+/* citizen login */
+.heading{
+    font-size: 40px;
+    text-align: center;
+    padding:30px;
+}
+.container {
+    width: 60%;
+    margin: 50px auto;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 25px;
+    display: block;
+    font-size: 35px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin: 35px auto 15px;
+    display: block;
+    width: 60%;
+    padding: 14px;
+    background: #3b3f85;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.forgot {
+    float: right;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #5b7bbd;
+}
+
+.register {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+    }
+
+    button {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* 📲 Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        width: 75%;
+    }
+}
+
+
+/* Footer */
+.footer {
+  background: #3b3f8f;
+  color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* Links */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Text */
+.footer-text {
+  font-size: 25px;
+  opacity: 0.9;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-links a {
+    font-size: 16px;
+  }
+
+  .footer-text {
+    font-size: 14px;
+  }
+}
+
+</style>
+</head>
+<body>
+    
+    <header class="navbar">
+  <div class="logo">
+    <span class="dot"></span>
+    <span class="text">G-E-Portal</span>
+  </div>
+
+  <!-- Hamburger -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+  <nav class="menu">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" class="login-btn">Login</a>
+  </nav>
+</header>
+
+<!--Citizen login-->
+
+ <h1 class="heading">Citizen login</h1>
+
+<div class="container">
+    <label>Mobile Number / User ID</label>
+    <input type="text" id="userid" placeholder="Enter mobile number">
+
+    <label>Password / OTP</label>
+    <input type="password" id="password" placeholder="Enter password or OTP">
+
+    <a href="#" class="forgot">Forgot password?</a>
+
+    <button onclick="login()">Login</button>
+
+    <p class="register">New user? Register</p>
+</div>
+
+<script>
+    function login() {
+    const userId = document.getElementById("userid").value;
+    const password = document.getElementById("password").value;
+
+    if (userId === "" || password === "") {
+        alert("Please fill all fields");
+        return;
+    }
+
+    // Navigate to next page
+    window.location.href = "applicationdetails.html";
+}
+
+</script>
+
+<!--footer section-->
+
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Accessibility</a>
+  </div>
+
+  <p class="footer-text">
+    © 2024 Ration Card Services. All rights reserved.
+  </p>
+</body>
+</html>

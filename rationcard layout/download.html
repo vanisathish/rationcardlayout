@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ .card-container {
+  width: 700px;
+  margin: 80px auto;
+  background: #f7f9fb;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+img {
+  width: 220px;
+  border-radius: 6px;
+}
+
+.details p {
+  margin: 6px 0;
+  font-size: 30px;
+}
+
+.approved {
+  background: #e6f4ea;
+  padding: 5px 10px;
+  border-radius: 4px;
+  display: inline-block;
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-right: 10px;
+  background: #3b3f83;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 30px;
+}
+
+#successMsg {
+  display: none;
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+/* 📱 Media Query */
+@media (max-width: 768px) {
+  .card-container {
+    width: 90%;
+  }
+
+  .content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+    </style>
+</head>
+<body>
+    
+    <div class="card-container">
+  <h2>Download Ration Card</h2>
+
+  <div class="content">
+    <img src="image/Depth 6, Frame 4.jpg" alt="Ration Card">
+
+    <div class="details">
+      <p><strong>Application Number:</strong> RC2024001234</p>
+      <p><strong>Applicant Name:</strong> Priya Sharma</p>
+      <p><strong>Application Date:</strong> 2024-07-20</p>
+      <p class="approved">Current Status: Approved</p>
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button onclick="downloadPDF()">Download PDF</button>
+    <button onclick="window.print()">Print</button>
+  </div>
+
+  <p id="successMsg">Download successful ✅</p>
+</div>
+
+<script>
+    function downloadPDF() {
+  // simulate download
+  document.getElementById("successMsg").style.display = "block";
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+
+        *{
+            font-family: 'inter';
+
+        }
+        body {
+  background: #f5f6f8;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #f8f9fb;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo .dot {
+  width: 10px;
+  height: 10px;
+  background: #000;
+}
+
+.logo .text {
+  font-size: 30px;
+  color: #2b2f7a;
+  font-weight: bold;
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+}
+
+/* Login Button */
+.login-btn {
+  background: #2b2f7a;
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 10px;
+}
+
+/* Hamburger */
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: #f8f9fb;
+    flex-direction: column;
+    width: 200px;
+    padding: 15px;
+    gap: 15px;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  #menu-toggle:checked ~ .menu {
+    display: flex;
+  }
+}
+
+
+.steps-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 80px auto;
+    width: 90%;
+}
+
+.step {
+    width: 70px;
+    height: 70px;
+    background: #3b3f85;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.line {
+    flex: 1;
+    height: 6px;
+    background: #ffffff;
+    margin: 0 10px;
+    border-radius: 4px;
+}
+
+/* Optional: active / completed step */
+.step.active {
+    background: #3b3f85;
+}
+
+.container {
+    width: 60%;
+    margin: 40px auto;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 25px;
+    font-size: 30px;
+}
+
+input, select{
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    border-radius: 8px;
+    border: 1px solid #cfd8e3;
+    font-size: 28px;
+}
+
+button {
+    margin: 40px auto;
+    display: block;
+    width: 50%;
+    padding: 14px;
+    background: #3b3f85;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 10px 20px;
+  background: #3f3d85;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+    }
+
+    button {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+
+/* 📲 Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+    .container {
+        width: 75%;
+    }
+}
+
+
+/* Footer */
+.footer {
+  background: #3b3f8f;
+  color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+/* Links */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Text */
+.footer-text {
+  font-size: 25px;
+  opacity: 0.9;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .footer-links a {
+    font-size: 16px;
+  }
+
+  .footer-text {
+    font-size: 14px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+     <header class="navbar">
+  <div class="logo">
+    <span class="dot"></span>
+    <span class="text">G-E-Portal</span>
+  </div>
+
+  <!-- Hamburger -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+  <nav class="menu">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizenlogin.html" class="login-btn">Login</a>
+  </nav>
+</header>
+
+
+<div class="steps-container">
+    <div class="step ">1</div>
+    <div class="line"></div>
+
+    <div class="step active">2</div>
+    <div class="line"></div>
+
+    <div class="step">3</div>
+    <div class="line"></div>
+
+    <div class="step">4</div>
+</div>
+
+  <div class="container">
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Enter your full name">
+
+    <label>Gender</label>
+    <select id="gender">
+        <option value="">Select gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+
+    <label>Date of Birth</label>
+    <input type="date" id="dob">
+
+    <label>Aadhaar Number</label>
+    <input type="text" id="aadhaar" placeholder="Enter your 12-digit Aadhaar number">
+
+    <label>Mobile Number</label>
+    <input type="text" id="mobile" placeholder="Enter your 10-digit mobile number">
+
+    <button onclick="nextPage()">Next</button>
+</div>
+  
+<script>
+    function nextPage() {
+    const name = document.getElementById("name").value.trim();
+    const gender = document.getElementById("gender").value;
+    const dob = document.getElementById("dob").value;
+    const aadhaar = document.getElementById("aadhaar").value.trim();
+    const mobile = document.getElementById("mobile").value.trim();
+
+    if (name === "" || gender === "" || dob === "" || aadhaar === "" || mobile === "") {
+        alert("Please fill all the fields");
+        return;
+    }
+
+    if (aadhaar.length !== 12 || isNaN(aadhaar)) {
+        alert("Enter valid 12-digit Aadhaar number");
+        return;
+    }
+
+    if (mobile.length !== 10 || isNaN(mobile)) {
+        alert("Enter valid 10-digit mobile number");
+        return;
+    }
+
+    // Navigate to next page
+    window.location.href = "addressdetails.html";
+}
+
+</script> 
+
+
+<!--footer section-->
+<footer class="footer">
+  <div class="footer-links">
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Accessibility</a>
+  </div>
+
+  <p class="footer-text">
+    © 2024 Ration Card Services. All rights reserved.
+  </p>
+</body>
+</html>

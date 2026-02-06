@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+
+        *{
+            font-family: 'inter';
+
+        }
+        body {
+  background: #f5f6f8;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #f8f9fb;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo .dot {
+  width: 10px;
+  height: 10px;
+  background: #000;
+}
+
+.logo .text {
+  font-size: 30px;
+  color: #2b2f7a;
+  font-weight: bold;
+}
+
+/* Menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 25px;
+}
+
+/* Login Button */
+.login-btn {
+  background: #2b2f7a;
+  color: #fff !important;
+  padding: 8px 18px;
+  border-radius: 10px;
+}
+
+/* Hamburger */
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .menu {
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: #f8f9fb;
+    flex-direction: column;
+    width: 200px;
+    padding: 15px;
+    gap: 15px;
+    display: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  #menu-toggle:checked ~ .menu {
+    display: flex;
+  }
+}
+
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url("image/Depth 6, Frame 8.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dark overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* Content */
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 14px 26px;
+  font-size: 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Primary button */
+.primary {
+  background: #3b3f8f;
+  color: #fff;
+}
+
+.primary:hover {
+  background: #2e3275;
+}
+
+/* Secondary button */
+.secondary {
+  background: #ffffff;
+  color: #000;
+}
+
+.secondary:hover {
+  background: #e6e6e6;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .hero {
+    height: 75vh;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .btn {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+}
+
+
+
+/* Section */
+.info-section {
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Headings */
+.container h2 {
+  font-size: 40px;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.contact-title {
+  margin-top: 50px;
+}
+
+/* Paragraph */
+.container p {
+  font-size: 30px;
+  line-height: 1.8;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.btn-wrapper {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.apply-btn {
+  text-decoration: none;
+  background: #3b3f8f;
+  color: #fff;
+  padding: 15px 30px;
+  font-size: 30px;
+  font-weight: bold;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.apply-btn:hover {
+  background: #2e3275;
+}
+
+/* ✅ Media Query */
+@media (max-width: 768px) {
+  .container h2 {
+    font-size: 26px;
+  }
+
+  .container p {
+    font-size: 16px;
+  }
+
+  .apply-btn {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+
+  .contact-title {
+    margin-top: 35px;
+  }
+}
+
+    </style>
+</head>
+
+<body>
+    <header class="navbar">
+  <div class="logo">
+    <span class="dot"></span>
+    <span class="text">G-E-Portal</span>
+  </div>
+
+  <!-- Hamburger -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+  <nav class="menu">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="citizenlogin.html" class="login-btn">Login</a>
+  </nav>
+</header>
+
+<!--hero section-->
+<section class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Ration Card Services Portal</h1>
+    <p>Apply, track, and manage your ration card online.</p>
+
+    <div class="hero-buttons">
+      <a href="newuser.html" class="btn primary">Apply for New Ration Card</a>
+      <a href="status.html" class="btn secondary">Check Application Status</a>
+    </div>
+  </div>
+</section>
+
+<section class="info-section">
+  <div class="container">
+
+    <h2>Eligibility and Required Documents</h2>
+    <p>
+      To be eligible for a ration card, applicants must be residents of the state
+      and not possess any existing ration card. Required documents typically
+      include proof of residence (e.g., Aadhaar card, voter ID), proof of identity
+      (e.g., PAN card, passport), and a recent passport-sized photograph.
+      Specific requirements may vary, so please refer to the detailed guidelines
+      for your region.
+    </p>
+
+    <h2 class="contact-title">Contact Us</h2>
+    <p>
+      For any queries or assistance, please contact our helpline at
+      <strong>1800-123-4567</strong> or email us at
+      <strong>support@rationcard.gov.in</strong>.
+    </p>
+
+    <div class="btn-wrapper">
+      <a href="newuser.html" class="apply-btn">Apply for New Ration Card</a>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
